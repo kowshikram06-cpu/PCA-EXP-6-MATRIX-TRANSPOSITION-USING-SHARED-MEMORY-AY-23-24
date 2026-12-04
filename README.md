@@ -3,7 +3,7 @@
 <h3>ENTER YOUR NAME</h3>   Kowshik Ram S
 <h3>ENTER YOUR REGISTER NO</h3>  212225230143
 <h3>EX. NO</h3> 06
-<h3>DATE</h3>  02/12/2026
+<h3>DATE</h3>  04/12/2026
 <h1> <align=center> MATRIX TRANSPOSITION USING SHARED MEMORY </h3>
   Implement Matrix transposition using GPU Shared memory.</h3>
 
